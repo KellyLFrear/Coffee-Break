@@ -1,0 +1,231 @@
+@font-face {
+    font-family: "MinecraftStandard";
+    src: url("fonts/MinecraftStandard.otf") format("opentype");
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    overflow: hidden;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Background Color */
+    background-color: #78695A; 
+}
+
+body,
+button {
+    font-family: "MinecraftStandard", monospace;
+}
+
+/* Frame */
+.frame {
+    box-sizing: border-box;
+    position: relative;
+
+    width: 138px;
+    height: 205px;
+
+    transform: translateY(10px);
+
+    background-color: #B5A494;
+
+    border: 2px solid #796C5F;
+
+    box-shadow:
+        0 0 0 5px #594E42;
+}
+
+.frame-title {
+    position: absolute;
+
+    top: -33px;
+    left: -10px;
+
+    font-size: 10px;
+    color: #51463B;
+
+    white-space: nowrap;
+
+    -webkit-app-region: drag; /* Allows Window To Be Dragged/Moved */
+}
+
+/* Window Buttons */
+.window-buttons {
+    position: absolute;
+    top: -33px;
+    right: -12px;
+
+    display: flex;
+    gap: 3px;
+
+}
+
+.window-button {
+    padding: 0;
+
+    border: none;
+    background: transparent;
+
+    cursor: pointer;
+
+    -webkit-app-region: no-drag;
+}
+
+.window-button img {
+    width: 20px;
+    height: 20px;
+
+    display: block;
+
+    image-rendering: pixelated;
+}
+
+
+/* Start Screen */
+.start-screen {
+    width: 100%;
+    height: 100%;
+
+    color: #51463B;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+/* Grab A Cup Font */
+.start-screen h1 {
+    font-size: 16px;
+    margin: 0 0 10px 0;
+
+    text-align: center;
+
+    transform: translateY(40px);
+}
+
+/* Start Button */
+#start-button {
+    
+    width: 78px;
+    height: 24px;   
+    
+    color: #51463B;
+    font-size: 10px;
+
+    transform: translateY(45px);
+    
+    /* Centers Text */
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Height Dictates The Container Size */
+    padding: 0;
+
+    /* Borders */
+    border: 1px solid #7D6C5B; /* Lightest Brown (Gradient) Border */
+    border-radius: 0;
+
+     box-shadow: 
+        0 0 0 1px #6C5D4F, /* Medium Brown Gradient Border */
+        0 0 0 3px #51463B; /* Dark Brown Border */
+
+
+    /* Button Background */
+    background: #C6AC91;
+
+   
+
+    cursor: pointer;
+}
+
+
+/* Drink Choice Page */
+.drink-selection {
+    display: none;
+}
+
+/* "Pick Your Drink" Font */
+.drink-selection h1 {
+    font-size: 9px;
+    margin: 0 0 10px 0;
+    
+    color: #51463B;
+
+    text-align: center;
+
+    transform: translateY(15px);
+}
+
+/* Drink Option Buttons */
+.drink-options {
+    display: grid;
+    grid-template-columns: repeat(2, 37px);
+
+    column-gap: 25px;
+    row-gap: 25px;
+
+    justify-content: center;
+    transform: translateY(25px) translateX(-5px)
+
+}
+
+.drink-option {
+    background: transparent;
+    border: none;
+    padding: 0;
+
+    cursor: pointer;
+}
+
+.drink-option img {
+    width: 45px;
+    height: 45px;
+
+    display: block;
+    image-rendering: pixelated;
+    
+    background: transparent;
+    border: none;
+    padding: 0;
+}
+
+
+/* Timer Scene */
+.timer-screen {
+    display: none;
+
+    width: 100%;
+    height: 100%;
+
+    justify-content: center;
+    align-items: center;
+}
+
+#selected-drink {
+    width: 74px;
+    height: 74px;
+
+    display: block;
+
+    margin: 50px auto 0;
+
+    image-rendering: pixelated;
+}

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <title>Coffee Break</title>
+
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body>
+
+        <!--- Start Screen Scene --->
+        <main class = "start-screen">
+            <div class = "frame">
+                <span class = "frame-title">Coffee Break</span>
+ 
+                <!-- Winoow Control Buttons -->
+                 <div class = "window-buttons">
+
+                    <button class = "minimize-button window-button">
+                        <img src = "images/button_images/minimize_btn.png" alt = "Minimize">
+                    </button>
+
+                    <button class = "exit-button window-button">
+                        <img src = "images/button_images/exit_btn.png" alt = "Close">
+                    </button>
+
+                 </div>
+
+                <h1>Grab<br>a cup</h1>
+
+                <button id="start-button">
+                    Start
+                </button>
+            </div>
+        </main>
+
+
+        <!--- Drink Selection Scene --->
+        <main class = "drink-selection">
+            <div class = "frame">
+                <span class = "frame-title">Coffee Break</span>
+                
+                <!-- Winoow Control Buttons -->
+                 <div class = "window-buttons">
+
+                    <button class = "minimize-button window-button">
+                        <img src = "images/button_images/minimize_btn.png" alt = "Minimize">
+                    </button>
+
+                    <button class = "exit-button window-button">
+                        <img src = "images/button_images/exit_btn.png" alt = "Close">
+                    </button>
+
+                 </div>
+                 
+                 <h1>Pick your drink:</h1>
+
+                 <!-- Drink Option Buttons -->
+                  <div class = "drink-options">
+
+                    <!-- Green Tea Option -->
+                    <button id = "green-tea-button" class = "drink-option">
+                        <img src = "images/drink_images/green_tea_37x37.png" alt = "Green Tea">
+                    </button>
+
+                    <!-- Rose Tea Option -->
+                    <button id = "rose-tea-button" class = "drink-option">
+                        <img src = "images/drink_images/rose_tea_37x37.png" alt = "Rose Tea">
+                    </button>
+
+                    <!-- Coffee Option -->
+                    <button id = "coffee-button" class = "drink-option">
+                        <img src = "images/drink_images/coffee_37x37.png" alt = "Coffee">
+                    </button>
+
+                    <!-- Matcha Option -->
+                    <button id = "matcha-button" class = "drink-option">
+                        <img src = "images/drink_images/matcha_37x37.png" alt = "Matcha">
+                    </button>
+
+                  </div>
+
+            </div>
+        </main>
+
+
+        <!-- Timer Scene -->
+        <main class="timer-screen">
+            <div class="frame">
+
+                <span class="frame-title">Coffee Break</span>
+
+                <!-- Window Control Buttons -->
+                <div class="window-buttons">
+
+                    <button class="minimize-button window-button">
+                        <img src="images/button_images/minimize_btn.png" alt="Minimize">
+                    </button>
+
+                    <button class="exit-button window-button">
+                        <img src="images/button_images/exit_btn.png" alt="Close">
+                    </button>
+
+                </div>
+
+                <!-- Selected Drink -->
+                <img id="selected-drink" alt="Selected Drink">
+
+            </div>
+        </main>
+
+        <script src="renderer.js"></script>
+    </body>
+</html>
